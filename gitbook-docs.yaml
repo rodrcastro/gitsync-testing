@@ -1,0 +1,17 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Site with image
+  structure:
+    - type: space
+      key: space-1
+      title: Docs
+      path: docs
+      default: true
+      content:
+        directory: ./docs
+    - type: space
+      key: space-2
+      title: Landing Page
+      path: landing-page
+      content:
+        directory: ./landing-page
